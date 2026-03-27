@@ -1,0 +1,28 @@
+{
+  "name": "curso-nodejs",
+  "version": "1.0.0",
+  "description": "ejecicios de nodejs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/l-damian/cursoNodeJS.git"
+  },
+  "keywords": [
+    "ejercicios",
+    "ejemplos",
+    "primeros",
+    "pasos"
+  ],
+  "author": "Luis Damián",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/l-damian/cursoNodeJS/issues"
+  },
+  "homepage": "https://github.com/l-damian/cursoNodeJS#readme",
+  "dependencies": {
+    "picocolors": "^1.1.1"
+  }
+}
